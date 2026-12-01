@@ -1,0 +1,44 @@
+header {
+    background-image: url(https://ts1.tc.mm.bing.net/th/id/OIP-C.LyB1OvMXSxLKwaeoFLGpfgHaD7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 1px solid #2b2070;
+    text-shadow: 2px 2px 4px #000;
+}
+
+h1 {
+    text-align: center;
+}
+
+.tablehead {
+    background-color: rgb(26, 8, 223);
+    color: antiquewhite;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+}
+
+tr {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+body {
+    font-family: "微软雅黑";
+    color: #333;
+    line-height: 1.6;
+}
+
+.card {
+    background-color: aqua;
+    border-width: 1px;
+    border-radius: 12px;
+}
+h3{text-align: center;}
+p{text-align: center;}

@@ -1,0 +1,86 @@
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作业</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>校园美食节·欢乐开启</h1>
+    </header>
+    <main>
+        <section>
+            <h2>校园美食节活动安排表</h2>
+            <table border="1">
+                <tr class="tablehead">
+                    <th>活动日期</th>
+                    <th>时间段</th>
+                    <th>活动内容</th>
+                    <th>活动地点</th>
+                </tr>
+                <tr>
+                    <td rowspan="2">6月16日</td>
+                    <td>上午9点到12点</td>
+                    <td>美食制作体验</td>
+                    <td>学校一食堂</td>
+                </tr>
+                <tr>
+                    <td>下午2点到5点</td>
+                    <td>美食品鉴大赛</td>
+                    <td>学校一食堂</td>
+                </tr>
+                <tr>
+                    <td>6月17日</td>
+                    <td>全天</td>
+                    <td>特色小吃展销</td>
+                    <td>校内小吃街</td>
+                </tr>
+            </table>
+        </section>
+        <section>
+            <h2>美食节在线报名</h2>
+            <form action="" method="post">
+                用户名：
+                <input type="text" name="usename">
+                手机号：
+                <input type="tel" pattern="1[3-9]\d{9}"><br>
+                性别：
+                <input type="radio" name="gender" value="男">男
+                <input type="radio" name="gender" value="女">女<br>
+                参加项目：
+                <input type="checkbox" name="task" value="美食制作体验">美食制作体验
+                <input type="checkbox" name="task" value="美食品鉴大赛">美食品鉴大赛
+                <input type="checkbox" name="task" value="特色小吃展销">特色小吃展销<br>
+                <label for="grate">年级</label>
+                <select name="grate" id="grate">
+                    <option value="1">大一</option>
+                    <option value="2">大二</option>
+                    <option value="3">大三</option>
+                </select>
+                <label for="留言">留言</label>
+                <textarea name="留言" id="留言" rows="3" cols="30"></textarea><br>
+                <input type="button" value="提交">
+            </form>
+        </section>
+        <section id="apple">
+            <h2>美食点评专区</h2>
+            <article class="card">
+                <h3>招牌麻辣烫</h3>
+                <p>好吃不贵</p>
+            </article>
+            <article class="card">
+                <h3>招牌鸡公煲</h3>
+                <p>真的很便宜</p>
+            </article>
+            <article class="card">
+                <h3>陕西肉夹馍</h3>
+                <p>肥而不腻</p>
+            </article>
+        </section>
+    </main>
+</body>
+
+</html>
