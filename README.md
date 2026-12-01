@@ -22,7 +22,7 @@
 
 
 
-考核二
+## 考核二
 
 
 [git学习笔记](https://github.com/KSQ-666/Tasks/blob/main/git%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.md)
@@ -38,6 +38,11 @@
 
 [学习感想](https://github.com/KSQ-666/Tasks/blob/main/%E5%AD%A6%E4%B9%A0%E6%84%9F%E6%83%B3.md)
 
+
+
+
+## 考核三
+[HTML学习笔记](https://github.com/KSQ-666/Tasks/blob/main/HTML%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.md)
 
 
 
