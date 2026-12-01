@@ -54,6 +54,10 @@
 
 
 
+[静态网页作品链接](https://github.com/KSQ-666/Tasks/blob/main/%E9%9D%99%E6%80%81%E7%BD%91%E9%A1%B5%E4%BD%9C%E5%93%81%E9%93%BE%E6%8E%A5.md)
+
+
+
 
 
 
