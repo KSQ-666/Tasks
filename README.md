@@ -50,6 +50,13 @@
 [css学习笔记](https://github.com/KSQ-666/Tasks/blob/main/css%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.md)
 
 
+[JavaScript学习笔记](https://github.com/KSQ-666/Tasks/blob/main/JavaScript%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.md)
+
+
+
+
+
+
 
 
 
