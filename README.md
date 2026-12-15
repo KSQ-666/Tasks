@@ -58,7 +58,10 @@
 
 
 
-
+## 考核四
+[geek招新网站复刻作品](https://ksq-666.github.io/Tasks/geek%E6%8B%9B%E6%96%B0%E7%BD%91%E7%AB%99/geek%E6%8B%9B%E6%96%B0%E7%BD%91%E7%AB%99%E5%A4%8D%E5%88%BB.html)
+[geek招新网站html和css](https://github.com/KSQ-666/Tasks/tree/main/geek%E6%8B%9B%E6%96%B0%E7%BD%91%E7%AB%99)
+[geek招新网站复刻页面编后感](https://github.com/KSQ-666/Tasks/blob/main/%E9%A1%B5%E9%9D%A2%E7%BC%96%E5%90%8E%E6%84%9F.md)
 
 
 
